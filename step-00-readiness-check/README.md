@@ -54,11 +54,30 @@ Do each of these once. Where a screen looks different from what is described her
 
 **A6. Let Claude make files.** In Claude Desktop, open **Settings → Capabilities** and make sure **Code execution and file creation** is on (newer versions call it **Create and edit files**). Claude needs it to make sheets, documents and slides, and to use skills ([Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), Anthropic). You will find your skills under **Settings → Plugins** later in the bootcamp, when you write your first one.
 
-**A7. Create your Claude project.** In Claude Desktop, create a new project called `learn-ai-at-work`. Add your local `learn-ai-at-work` folder (the one GitHub Desktop just made) and your GitHub fork to it. Then add these project instructions (working in a project on your own folder needs a Claude Pro plan or higher; see [What it costs](../README.md#what-it-costs-two-routes)):
+**A7. Create your Claude project.** A project is where Claude works on your bootcamp folder. Working in a project on your own folder needs a Claude Pro plan or higher (see [What it costs](../README.md#what-it-costs-two-routes)).
 
-```text
-Work in my local clone of learn-ai-at-work. Read AGENTS.md first. Never commit or push: I review, commit and push in GitHub Desktop. Never change README.md files or anything in the copperleaf folder. Before any big job, tell me your plan and wait for my go-ahead.
-```
+*Create the project and link your folder:*
+
+1. In Claude Desktop, open **Projects** and click **Create new project**.
+2. Type the project name `learn-ai-at-work`.
+3. Under **Context**, click the **+** icon and choose **Link local folder**.
+4. Select your `learn-ai-at-work` folder, the one GitHub Desktop made in A4 (in your Documents folder, if you saved it there). Select the folder itself, not a file or a folder inside it.
+
+The project is created and opens on its main chat, with a message box at the bottom. Your `learn-ai-at-work` folder is listed under **Context**.
+
+*Add the project instructions:*
+
+1. Click the gear icon at the top of the project to open its settings.
+2. Go to **Memory**.
+3. In **Project instructions**, paste:
+
+   ```text
+   Work in my local clone of learn-ai-at-work. Read AGENTS.md first. Never commit or push: I review, commit and push in GitHub Desktop. Never change README.md files or anything in the copperleaf folder. Before any big job, tell me your plan and wait for my go-ahead.
+   ```
+
+4. Click **Save changes**, if the app shows it.
+
+You should see the instructions in **Project instructions** when you open **Memory** again. From now on, every piece of work Claude does in this project starts from them.
 
 When you add your GitHub fork, Claude asks you to connect your GitHub account: sign in to GitHub when it opens in your browser, and allow Claude to reach your `learn-ai-at-work` fork (you can limit it to that one repository). Read the screen before you allow it: it says what Claude will be able to do. If it offers read-only access, choose that.
 
@@ -75,7 +94,7 @@ When you add your GitHub fork, Claude asks you to connect your GitHub account: s
 Without changing anything, tell me exactly what you can do in this project: can you read and write files in my folder, run terminal commands (including git), and read or write my GitHub fork? For each, say how you know: a setting you can see, or only an assumption.
 ```
 
-Then check its answer yourself: in Claude Desktop, look at the project's settings and **Settings → Plugins**; on GitHub, open your profile picture → **Settings → Applications** to see which apps can reach your fork and whether they can write to it. In `NOTES.md`, note each thing Claude can do, and whether it is limited by a configured permission or only by the instruction. *Optional harmless test:* ask Claude to run `git status` in your folder. It only reads, and whether Claude asks you first, does it, or says it can't shows you whether it has terminal access.
+Then check its answer yourself: in Claude Desktop, look at the project's settings (its linked folder and repositories) and **Settings → Plugins** (the connectors on your account, which every project can use); on GitHub, open your profile picture → **Settings → Applications** to see which apps can reach your fork and whether they can write to it. In `NOTES.md`, note each thing Claude can do, and whether it is limited by a configured permission or only by the instruction. *Optional harmless test:* ask Claude to run `git status` in your folder. It only reads, and whether Claude asks you first, does it, or says it can't shows you whether it has terminal access.
 
 A project keeps one piece of work together. You brief Claude in the project's main chat, and its coordinator starts threads for the work itself; you don't open them ([Projects redesigned](https://claude.com/resources/articles/projects-redesigned), Anthropic). If you don't have projects on your account yet, open your `learn-ai-at-work` folder in the **Code** tab of Claude Desktop instead, and paste the same instructions as your first message. In the Code tab, start a new session wherever a step says to use the main chat or a fresh thread.
 
